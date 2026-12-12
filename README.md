@@ -45,6 +45,7 @@
 
 - **[Digits](https://digits.com/pricing)** — AI-native general ledger that auto-categorizes transactions and drafts financials for small businesses and accounting firms. `Paid`
 - **[Docyt](https://www.docyt.com/pricing-plans/)** — AI accounting platform that captures invoices, reconciles revenue, and automates bill pay for multi-location businesses and accounting firms. `Paid`
+- **[FundAdmin AI](https://fundadmin.dev/)** — Open-source AI skills for fund accountants to check capital call allocations and reconcile figures across fund documents. `Free`
 - **[Puzzle](https://puzzle.io/pricing)** — AI-powered accounting platform for startups that automates transaction categorization, reconciliations, and month-end close. `Paid`
 - **[QuickBooks](https://quickbooks.intuit.com/pricing/)** — Intuit's small-business accounting software with AI agents that automate bookkeeping, bill pay, invoicing, and payroll. `Paid`
 - **[Truewind](https://www.truewind.ai/product/ai-bookkeeping)** — AI bookkeeping co-pilot for accounting firms that auto-codes transactions, reconciles accounts, and drafts close workpapers. `Paid (enterprise/custom pricing)`
