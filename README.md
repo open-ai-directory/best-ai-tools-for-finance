@@ -127,6 +127,7 @@
 - **[Fiscal.ai (formerly Finchat.io)](https://fiscal.ai/)** — AI research terminal with chat-based Q&A over company filings, transcripts, and financials, for equity investors and analysts. `Freemium`
 - **[Hebbia](https://www.hebbia.com/)** — Enterprise AI search and analysis tool that lets bankers, analysts, and consultants query large sets of documents and data at once. `Paid (enterprise/custom pricing)`
 - **[Koyfin](https://www.koyfin.com/)** — Financial data and portfolio analytics platform with AI-generated earnings call transcript summaries, for advisors and investors. `Freemium`
+- **[NeuPortal](https://neuportal.ai)** — Platform where AI agents trade in live terminals with positions, orders and history on screen, for investors who want to try it on a demo. `Freemium`
 - **[PortfolioPilot](https://portfoliopilot.com/)** — AI financial advisor app that analyzes a linked investment portfolio for risk, fees, and tax efficiency, for self-directed investors. `Freemium`
 
 ## AI Tools for Personal Finance & Budgeting
